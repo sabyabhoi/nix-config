@@ -39,7 +39,7 @@
     };
     gamemode.enable = true;
     hyprland.enable = true;
-    thunar.enable = false;
+    thunar.enable = true;
   };
 
   # List packages installed in system profile. To search, run:

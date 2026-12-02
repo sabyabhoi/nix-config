@@ -12,7 +12,6 @@
       ardour
       awww
       # beyond-all-reason
-      # brave
       btop
       # calibre
       ctags
@@ -33,7 +32,6 @@
       godot
       grim
       guitarix
-      # guvcview
       guvcview
       handy
       # httpie-desktop
